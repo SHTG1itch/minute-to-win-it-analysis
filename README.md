@@ -1,17 +1,17 @@
 # Minute to Win It
 
-A class game produced 23 recorded times, with six entries at exactly 60 seconds. Two executed Python notebooks explore what the deadline hides and why the apparent phone-group difference changes direction.
+Of 23 players, 16 finished before the minute, one won at the buzzer, and six timed out. The notebooks explore the cost of the final win and why a phone-group comparison reverses when birth season is taken into account.
 
 | Notebook | Question and result |
 | --- | --- |
-| [Racing the clock](notebooks/01_racing_the_clock.ipynb) | Why does averaging only sub-minute finishes lower the mean by 7.08 seconds? An interactive completion curve and a staircase-area calculation explain the difference. |
-| [When the phone gap reverses](notebooks/02_when_the_phone_gap_reverses.ipynb) | Why does the Android-minus-iPhone gap move from +2.42 to −3.56 seconds? A within-season decomposition and all 2,100 season-preserving label assignments show what drives the change. |
+| [Racing the clock](notebooks/01_racing_the_clock.ipynb) | The last win took 77 additional player-seconds. A completion curve, restricted mean, and station-time model explain when a 49-second cutoff would outperform the full minute on wins per hour. |
+| [When the phone gap reverses](notebooks/02_when_the_phone_gap_reverses.ipynb) | The Android-minus-iPhone elapsed-time gap changes from +2.36 seconds overall to −3.63 within seasons. Win-rate and speed contributions, 2,100 exact permutations, and a leave-one-out check explain the reversal and its limits. |
 
 ## Data
 
 [The raw CSV](data/minute-to-win-it.csv) preserves the four headers and all 23 data rows from the **Sheet1** tab of *Minute to Win It*, including spelling, capitalization, and spacing. Names are retained in the private source CSV. Charts and statistical summaries omit them. The second notebook standardizes phone labels and maps the single “Summmer” entry to “Summer” in memory.
 
-The game title and maximum recorded time suggest seconds. The sheet has no timeout indicator. Both notebooks distinguish recorded times from eventual completion times.
+The scorekeeper recorded **59** for the one participant who finished at exactly 60 seconds and **60** for each timeout. Both notebooks derive elapsed seconds and a win flag from this rule. Time beyond 60 seconds is unobserved for the six timeouts.
 
 ## Run
 
